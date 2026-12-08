@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assam Rifles — Basic Electronics Training Portal</title>
+  <meta name="description" content="Interactive Basic Electronics Training Module for Assam Rifles recruits and instructing officers. Includes 10 physics-accurate virtual experiments, officer lesson plans, projector mode, and squad mastery tracking." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L4 5v6c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V5l-8-3z"/>
+            <path d="M8 12h2l1.5-3 2 6L15 12h1.5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Assam Rifles · Basic Electronics</span>
+          <span class="brand-subtitle">Sentinels of the North East · Training Wing</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Overview</a>
+        <a href="#curriculum" class="nav-link">10 Experiments</a>
+        <a href="#field-tools" class="nav-link">Bench Tools</a>
+        <a href="officer.html" class="nav-link">Officer Portal</a>
+        <a href="recruit.html" class="nav-link">Recruit Workbench</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker">Technical Induction Module · 10 Practical Experiments</span>
+          <h1>Hands-On Basic Electronics for Assam Rifles Recruits</h1>
+          <p class="hero-lead">
+            A disciplined, interactive training platform built for classroom instruction and individual bench practice. Master foundational DC circuits, semiconductor switching, sensors, and 555 timing systems through live physics simulations and practical breadboard drills.
+          </p>
+          <div class="hero-actions">
+            <a href="recruit.html" class="btn btn-lg btn-primary" id="hero-recruit-cta">Enter Recruit Workbench</a>
+            <a href="officer.html" class="btn btn-lg btn-brass" id="hero-officer-cta">Open Officer Console</a>
+            <a href="#curriculum" class="btn btn-lg btn-outline">Browse 10 Experiments</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>10 Labs</strong>
+              <span>Live Circuit &amp; Scope Sims</span>
+            </div>
+            <div class="metric-item">
+              <strong>2 Portals</strong>
+              <span>Officer &amp; Individual Recruit</span>
+            </div>
+            <div class="metric-item">
+              <strong>30 Drills</strong>
+              <span>Verified Quiz &amp; Viva Checks</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-frame" style="margin:0;">
+            <img src="assets/hero-bench.jpg" alt="Precision military electronics training workbench with digital multimeter, solderless breadboard, LEDs, and oscilloscope displaying a green square wave" />
+            <figcaption class="hero-caption">
+              <span>Basic Electronics Module · Interactive Lab</span>
+              <code id="home-progress-summary">10 Hands-On Experiments · Ready</code>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual Portal Launcher -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Role-Specific Portals</span>
+            <h2>Two Dedicated Interfaces for One Training Mission</h2>
+          </div>
+          <p class="section-desc">
+            Select your role below. Both portals share the exact same 10-experiment syllabus and real-time circuit simulation engine, tailored to teaching versus self-paced hands-on practice.
+          </p>
+        </div>
+
+        <div class="portal-grid">
+          <article class="portal-card portal-officer">
+            <div>
+              <span class="portal-role-label">Portal 01 · Commanding Officer / Instructor</span>
+              <h3>Army Officer Instruction Console</h3>
+              <p>
+                Conduct structured theory lectures, live circuit demonstrations, practical bench supervision, and platoon-wide skill evaluations from a single command desk.
+              </p>
+              <ul class="feature-list">
+                <li>Full-screen <strong>Projector / Whiteboard Mode</strong> for live classroom circuit demos</li>
+                <li>Time-boxed lesson plans, teaching scripts, and common recruit mistake fixes</li>
+                <li>Oral <strong>Viva Inspection Questions</strong> with model answers and per-bench BOM tables</li>
+                <li>Editable <strong>Squad Mastery Roster</strong> with CSV grade export and printable lab handouts</li>
+              </ul>
+            </div>
+            <div>
+              <a href="officer.html" class="btn btn-brass btn-lg" id="card-officer-cta">Launch Officer Console →</a>
+            </div>
+          </article>
+
+          <article class="portal-card">
+            <div>
+              <span class="portal-role-label">Portal 02 · Individual Assam Rifles Recruit</span>
+              <h3>Recruit Interactive Workbench</h3>
+              <p>
+                Learn at your own pace with safe virtual experiments before wiring physical breadboards. Every lab includes live digital multimeter readouts, fault simulations, and a mission goal.
+              </p>
+              <ul class="feature-list">
+                <li><strong>10 Interactive Simulators</strong> with real-time current flow, LED burnout &amp; scope traces</li>
+                <li>Auto-verified <strong>Bench Missions</strong> that test practical understanding hands-on</li>
+                <li>Step-by-step breadboard wiring procedures, safety rules &amp; Assam Rifles field relevance</li>
+                <li>3-question checkpoint quiz per experiment and printable <strong>Completion Certificate</strong></li>
+              </ul>
+            </div>
+            <div>
+              <a href="recruit.html" class="btn btn-primary btn-lg" id="card-recruit-cta">Launch Recruit Workbench →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10-Experiment Curriculum Map -->
+    <section class="section section-alt" id="curriculum">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Module Syllabus · Progressive Mastery</span>
+            <h2>The 10 Basic Electronics Experiments</h2>
+          </div>
+          <p class="section-desc">
+            Sequenced from Ohm's Law and safe LED biasing through diodes, transistors, photoresistor night perimeter lights, and NE555 tactical signal flashers.
+          </p>
+        </div>
+
+        <div class="curriculum-grid" id="curriculum-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4-Stage Training Methodology -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Structured Training Drill</span>
+            <h2>Four-Stage Learning Cycle Per Experiment</h2>
+          </div>
+        </div>
+        <div class="drill-steps">
+          <div class="drill-step">
+            <div class="drill-step-num">01</div>
+            <h3>Briefing &amp; Field Context</h3>
+            <p>Understand the governing law, safety rule, and exactly where the circuit operates in tactical radios, power packs, and perimeter gear.</p>
+          </div>
+          <div class="drill-step">
+            <div class="drill-step-num">02</div>
+            <h3>Virtual Bench Simulation</h3>
+            <p>Adjust real parameters on the live simulator, safely witness overcurrent or open-circuit faults, and complete the guided bench mission.</p>
+          </div>
+          <div class="drill-step">
+            <div class="drill-step-num">03</div>
+            <h3>Physical Breadboard Build</h3>
+            <p>Follow the numbered BOM and wiring drill on an 830-point breadboard, verifying readings with a Digital Multimeter.</p>
+          </div>
+          <div class="drill-step">
+            <div class="drill-step-num">04</div>
+            <h3>Verification &amp; Viva</h3>
+            <p>Pass the 3-question checkpoint quiz and officer oral viva to log verified mastery on the platoon roster.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Built-In Field Reference Tools -->
+    <section class="section section-alt" id="field-tools">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Instant Bench Utilities</span>
+            <h2>Field Resistor Decoder &amp; Ohm's Law Reference</h2>
+          </div>
+          <p class="section-desc">
+            Use these quick calculators directly during practical labs to verify color-banded resistors and quarter-watt power limits before powering up.
+          </p>
+        </div>
+
+        <div class="tools-grid">
+          <div class="tool-panel">
+            <span class="section-kicker">Interactive Color Bands</span>
+            <h3>4-Band Resistor Color Code Decoder</h3>
+            <p style="font-size:0.88rem;color:var(--ink-500);">Select the four printed bands left-to-right to decode nominal resistance and tolerance.</p>
+            <div id="home-resistor-tool"></div>
+          </div>
+
+          <div class="tool-panel">
+            <span class="section-kicker">Safety &amp; Sizing</span>
+            <h3>Ohm's Law &amp; ¼-Watt Safety Calculator</h3>
+            <p style="font-size:0.88rem;color:var(--ink-500);">Check current draw, resistor wattage safety, and minimum Red LED series resistance.</p>
+            <div id="home-ohm-tool"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#f9f7f2;font-family:var(--font-display);">Assam Rifles — Basic Electronics Training Portal</strong>
+        <div style="font-size:0.82rem;margin-top:4px;">Sentinels of the North East · Technical Induction Curriculum (10 Experiments)</div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="officer.html">Officer Console</a>
+        <a href="recruit.html">Recruit Workbench</a>
+        <a href="#field-tools">Bench Tools</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/experiments-data.js"></script>
+  <script src="js/tools.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: assam-rifles-electronics
+    runtime: static
+    buildCommand: echo "Assam Rifles Basic Electronics Training Portal ready"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: public, max-age=300
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=86400

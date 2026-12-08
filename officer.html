@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Army Officer Console — Assam Rifles Basic Electronics</title>
+  <meta name="description" content="Instructor command console for Assam Rifles officers teaching Basic Electronics. Includes 10-experiment lesson plans, full-screen projector demonstration mode, squad mastery roster, and printable lab handouts." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container-wide header-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L4 5v6c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V5l-8-3z"/>
+            <path d="M8 12h2l1.5-3 2 6L15 12h1.5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Assam Rifles · Officer Instruction Console</span>
+          <span class="brand-subtitle">Basic Electronics Teaching &amp; Evaluation Desk</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Officer Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="officer.html" class="nav-link active">Officer Console</a>
+        <a href="recruit.html" class="nav-link">Switch to Recruit View</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="workspace-banner no-print">
+    <div class="container-wide workspace-banner-inner">
+      <div>
+        <h1>Army Officer / Instructor Console</h1>
+        <p>Manage classroom pacing, project live circuit demonstrations, inspect viva answers, and track recruit platoon mastery across all 10 labs.</p>
+      </div>
+      <div class="tab-bar" style="background:rgba(255,255,255,0.08);border-color:rgba(244,241,232,0.16);">
+        <button type="button" class="tab-btn active" data-officer-mode="lesson" style="color:inherit;">Lesson Plans &amp; Live Demo</button>
+        <button type="button" class="tab-btn" data-officer-mode="roster" style="color:inherit;">Squad Roster &amp; Grades</button>
+        <button type="button" class="tab-btn" data-officer-mode="handout" style="color:inherit;">Printable Lab Sheet</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="container-wide" style="padding-top:22px;">
+    <section class="officer-kpi-row no-print" id="officer-kpi-row" aria-label="Training Platoon Summary"></section>
+
+    <div class="workbench-layout">
+      <aside class="sidebar-panel no-print" aria-label="10 Experiment Syllabus">
+        <div class="sidebar-heading">10 Experiments · Squad Pass</div>
+        <div class="exp-nav-list" id="officer-exp-nav"></div>
+      </aside>
+
+      <section class="main-stage" id="officer-stage" aria-live="polite"></section>
+    </div>
+  </main>
+
+  <!-- Full-Screen Classroom Projector Mode Overlay -->
+  <div class="projector-overlay" id="projector-overlay" role="dialog" aria-modal="true" aria-labelledby="projector-title">
+    <div class="projector-header">
+      <div>
+        <span class="mono" style="font-size:0.74rem;color:var(--brass-400);text-transform:uppercase;letter-spacing:0.12em;">Assam Rifles Training Wing · Classroom Projector Mode</span>
+        <h2 id="projector-title">Live Circuit Demonstration</h2>
+      </div>
+      <button type="button" class="btn btn-ghost-light" id="close-projector-btn">Exit Projector Mode ✕</button>
+    </div>
+    <div id="projector-brief-strip" style="margin-bottom:16px;"></div>
+    <div id="projector-sim-mount" style="flex:1;"></div>
+  </div>
+
+  <footer class="site-footer no-print">
+    <div class="container-wide footer-inner">
+      <div>
+        <strong style="color:#f9f7f2;font-family:var(--font-display);">Assam Rifles — Officer Instruction Console</strong>
+        <div style="font-size:0.82rem;margin-top:4px;">Basic Electronics Module · 10 Structured Classroom &amp; Lab Sessions</div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Homepage</a>
+        <a href="recruit.html">Recruit Workbench</a>
+      </div>
+    </div>
+  </footer>
+
+  <style>
+    /* Ensure active tab pill inside dark banner reads crisp */
+    .workspace-banner .tab-btn { color: rgba(244,241,232,0.82) !important; }
+    .workspace-banner .tab-btn.active { background: var(--brass-600) !important; color: #ffffff !important; }
+  </style>
+
+  <script src="js/experiments-data.js"></script>
+  <script src="js/simulator-engine.js"></script>
+  <script src="js/officer.js"></script>
+</body>
+</html>

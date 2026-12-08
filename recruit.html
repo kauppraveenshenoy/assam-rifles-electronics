@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recruit Interactive Workbench — Assam Rifles Basic Electronics</title>
+  <meta name="description" content="Individual training workbench for Assam Rifles recruits. Practice all 10 basic electronics experiments with interactive circuit simulators, multimeter readouts, breadboard guides, quizzes, and a printable completion certificate." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container-wide header-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L4 5v6c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V5l-8-3z"/>
+            <path d="M8 12h2l1.5-3 2 6L15 12h1.5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Assam Rifles · Recruit Workbench</span>
+          <span class="brand-subtitle">Individual Basic Electronics Practice Lab</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Recruit Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="recruit.html" class="nav-link active">Recruit Workbench</a>
+        <a href="officer.html" class="nav-link">Officer Console</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="workspace-banner no-print">
+    <div class="container-wide workspace-banner-inner">
+      <div>
+        <h1>Individual Recruit Electronics Workbench</h1>
+        <p>Complete the virtual bench mission and 3-question check for each experiment to earn module completion.</p>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+        <input type="text" id="recruit-name-input" class="text-input" placeholder="Recruit Name" aria-label="Recruit Name" style="width:170px;background:rgba(255,255,255,0.1);color:#fff;border-color:rgba(244,241,232,0.22);" />
+        <input type="text" id="recruit-service-input" class="text-input" placeholder="Service / Roll No." aria-label="Service or Roll Number" style="width:140px;background:rgba(255,255,255,0.1);color:#fff;border-color:rgba(244,241,232,0.22);" />
+        <div class="progress-pill-bar">
+          <div>
+            <div class="mono" style="font-size:0.78rem;color:var(--scope-emerald);font-weight:700;" id="recruit-progress-text">0 / 10 Completed</div>
+            <div class="progress-track" style="margin-top:4px;">
+              <div class="progress-fill" id="recruit-progress-fill" style="width:0%;"></div>
+            </div>
+          </div>
+          <button type="button" class="btn btn-sm btn-brass" id="open-certificate-btn">Certificate</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container-wide">
+    <div class="workbench-layout">
+      <aside class="sidebar-panel no-print" aria-label="Experiment Selector">
+        <div class="sidebar-heading">10 Basic Electronics Labs</div>
+        <div class="exp-nav-list" id="recruit-exp-nav"></div>
+      </aside>
+
+      <section class="main-stage" id="recruit-stage" aria-live="polite"></section>
+    </div>
+  </main>
+
+  <!-- Printable Completion Certificate Modal -->
+  <div class="modal-backdrop" id="certificate-modal" role="dialog" aria-modal="true" aria-labelledby="cert-heading">
+    <div class="certificate-card">
+      <div class="mono" style="font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--brass-700);font-weight:700;">
+        Assam Rifles · Sentinels of the North East
+      </div>
+      <h2 id="cert-heading">Certificate of Technical Training</h2>
+      <p style="color:var(--ink-500);font-size:0.94rem;">Basic Electronics Induction Module (10 Practical Experiments)</p>
+      <p style="margin-top:16px;font-size:0.92rem;">This certifies that</p>
+      <div class="cert-recipient" id="cert-name-display">Assam Rifles Recruit</div>
+      <div class="mono" style="font-size:0.84rem;color:var(--ink-500);margin-bottom:16px;" id="cert-service-display">Training Wing</div>
+      <p style="max-width:52ch;margin:0 auto 14px;color:var(--ink-700);">
+        has actively participated in the Basic Electronics Interactive Workbench covering DC Fundamentals, Diode Rectification, Transistor Switching, Automatic LDR Sensing, and NE555 Signal Timing.
+      </p>
+      <div class="mono" style="font-size:0.9rem;font-weight:700;color:var(--green-800);margin-bottom:18px;" id="cert-score-display"></div>
+      <div style="display:flex;justify-content:space-between;margin-top:26px;padding-top:14px;border-top:1px solid var(--border-strong);font-size:0.84rem;color:var(--ink-700);">
+        <div>Date: <strong id="cert-date-display"></strong></div>
+        <div>Instructing Officer Signature: ___________________</div>
+      </div>
+      <div class="no-print" style="display:flex;justify-content:center;gap:10px;margin-top:24px;">
+        <button type="button" class="btn btn-primary" id="print-certificate-btn">Print / Save PDF</button>
+        <button type="button" class="btn btn-outline" id="close-certificate-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer no-print">
+    <div class="container-wide footer-inner">
+      <div>
+        <strong style="color:#f9f7f2;font-family:var(--font-display);">Assam Rifles — Recruit Electronics Workbench</strong>
+        <div style="font-size:0.82rem;margin-top:4px;">Progress saves automatically on this device · Works offline after initial load</div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Homepage</a>
+        <a href="officer.html">Officer Console</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/experiments-data.js"></script>
+  <script src="js/tools.js"></script>
+  <script src="js/simulator-engine.js"></script>
+  <script src="js/recruit.js"></script>
+</body>
+</html>
